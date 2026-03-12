@@ -1,0 +1,9 @@
+<div class="card">
+<h2>User Registration</h2>
+<form th:action="@{/register}" th:object="${user}" method="post">
+<input th:field="*{name}" placeholder="Name"/>
+<input th:field="*{email}" placeholder="Email"/>
+<input th:field="*{password}" placeholder="Password"/>
+<button type="submit">Register</button>
+</form>
+</div>

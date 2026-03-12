@@ -1,0 +1,27 @@
+body {
+    font-family: Arial;
+    background: #f4f6f9;
+}
+
+.card {
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 0 10px gray;
+}
+
+.dashboard-grid {
+    display: flex;
+    gap: 20px;
+}
+
+.box {
+    padding: 20px;
+    background: white;
+    box-shadow: 0 0 5px #ccc;
+}
+
+.income { color: green; }
+.expense { color: red; }
+.balance { color: blue; }
